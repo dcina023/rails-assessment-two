@@ -1,7 +1,9 @@
+<div class="hero-banner">
 <h1>All Vendors</h1>
+</div>
 
 <ul>
   <% @vendors.each do |vendor| %>
-    <li><%= link_to vendor.name, vendor_path(vendor) %></li>
+    <li><%= link_to vendor.name, vendor_path(vendor), class: "profile-link" %></li>
   <% end  %>
 </ul>

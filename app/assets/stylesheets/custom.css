@@ -1,0 +1,68 @@
+.hero-banner {
+  background-color: #2F4F4F;
+  padding: 2rem;
+  color: #F0F8FF;
+  border-radius: 10px 0px 10px 0px;
+  text-align: center;
+  font-family: Courier, monospace
+}
+
+ul {
+  list-style-image: url('sqpurple.gif');
+  list-style-type: square;
+  background: #CD5C5C;
+  padding: 20px;
+  border-radius: 5px 5px 5px 5px;
+}
+
+.profile-link {
+  color: #083653;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.profile-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4, p {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1c283c;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+  color: #4a5568; 
+}

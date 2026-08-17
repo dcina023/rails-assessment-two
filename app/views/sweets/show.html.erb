@@ -5,9 +5,9 @@
   </div>
 
   <ul>List of Vendors:
-    
+
     <% @sweet.vendors.each do |vendor| %>
-    <li><%= link_to vendor.name, vendor_path(vendor)%>
+    <li><%= link_to vendor.name, vendor_path(vendor), class: "profile-link"%>
     <% end %>
     </ul>
 

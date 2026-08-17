@@ -1,7 +1,9 @@
+<div class="hero-banner">
 <h1>All Sweets</h1>
+</div>
 
 <ul>
   <% @sweets.each do |sweet| %>
-    <li><%= link_to sweet.name, sweet_path(sweet) %></li>
+    <li><%= link_to sweet.name, sweet_path(sweet), class: "profile-link" %></li>
   <% end  %>
 </ul>
