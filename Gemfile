@@ -15,6 +15,9 @@ gem 'rails', '~> 7.1.0'
 gem 'puma', '~> 6.0'
 gem 'sqlite3', '~> 1.6'
 gem 'bcrypt', '~> 3.1.7'
+gem 'pry-rails'
+gem 'pry-byebug'
+gem 'sprockets-rails'
 
 # Required for Ruby 3.3+ (no longer default)
 gem 'ostruct'
