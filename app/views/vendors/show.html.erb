@@ -1,0 +1,36 @@
+<h3>Vendor:</h3>
+
+<div>
+  <p><%= @vendor.name %></p>
+</div>
+
+<h4>All Sweets Vendor Sells</h4>
+
+<ul>
+  <% @vendor.sweet_vendors.each do |sweet_vendor| %>
+    <li>
+      <%= link_to sweet_vendor.sweet.name, sweet_path(sweet_vendor.sweet) %>
+      - <%= sweet_vendor.comment %>
+    </li>
+  <% end %>
+</ul>
+
+<%= form_with model: @sweet_vendor, local: true do |form| %>
+  <%= form.hidden_field :vendor_id, value: @vendor.id %>
+
+  <div>
+    <%= form.label :sweet_id, "Select Item" %>
+    <%= form.collection_select :sweet_id, Sweet.all, :id, :name, prompt: "Choose an option" %>
+  </div>
+
+  <div>
+    <%= form.label :comment %>
+    <%= form.text_area :comment %>
+  </div>
+
+  <div>
+    <%= form.submit "Save" %>
+  </div>
+<% end %>
+ 
+
